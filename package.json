@@ -14,10 +14,11 @@
     "dotenv": "^17.2.3"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-ethers": "^4.0.1",
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
     "@openzeppelin/hardhat-upgrades": "^3.9.1",
     "ethers": "^6.15.0",
-    "hardhat": "^3.0.6"
+    "hardhat": "^2.26.3"
   },
   "description": ""
 }
